@@ -1,3 +1,4 @@
 # Welcome
 Welcome to the  Turrai robot wiki!
-* [[Introduction (In portuguese)|internal-ref]] 
+* [[Introduction (In portuguese)|About-the-Project]] 
+* [[Partner company (In portuguese)|About-the-Project]]
